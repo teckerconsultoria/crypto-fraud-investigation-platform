@@ -1,0 +1,39 @@
+2025-08-26 12:41:12 - INFO - Executando módulo: telegram
+2025-08-26 12:41:14 - ERROR - Erro no módulo Telegram: Traceback (most recent call last):
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\telegram_pipeline\pipeline_telegram_v2.py", line 28, in <module>
+    load_dotenv()
+    ~~~~~~~~~~~^^
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\main.py", line 364, in load_dotenv
+    return dotenv.set_as_environment_variables()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\main.py", line 93, in set_as_environment_variables
+    if not self.dict():
+           ~~~~~~~~~^^
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\main.py", line 76, in dict
+    resolve_variables(raw_values, override=self.override)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\main.py", line 239, in resolve_variables
+    for name, value in values:
+                       ^^^^^^
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\main.py", line 85, in parse
+    for mapping in with_warn_for_invalid_lines(parse_stream(stream)):
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\main.py", line 25, in with_warn_for_invalid_lines
+    for mapping in mappings:
+                   ^^^^^^^^
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\parser.py", line 173, in parse_stream
+    reader = Reader(stream)
+  File "C:\projetos\analise-cripto\forensic_investigation_pipeline\venv\Lib\site-packages\dotenv\parser.py", line 64, in __init__
+    self.string = stream.read()
+                  ~~~~~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe0 in position 187: invalid continuation byte
+
+2025-08-26 12:42:12 - INFO - Executando módulo: victims
+2025-08-26 12:42:12 - INFO - Módulo de análise de vítimas executado (simulado)
+2025-08-26 12:42:17 - INFO - Executando módulo: reporting
+2025-08-26 12:42:17 - INFO - Módulo de relatórios executado (simulado)
+2025-08-26 12:42:46 - INFO - Pipeline inicializada com sucesso
+2025-08-26 12:42:46 - INFO - [collection] Iniciando coleta multiplataforma
+2025-08-26 12:42:46 - INFO - [packaging] Pipeline concluída com sucesso
+2025-08-26 12:42:46 - INFO - Pipeline executada com sucesso. 10 arquivos gerados.

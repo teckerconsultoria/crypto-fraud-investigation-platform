@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  forensic-pipeline:
+    build: .
+    container_name: forensic_investigation_pipeline
+    environment:
+      - TELEGRAM_API_ID=${TELEGRAM_API_ID}
+      - TELEGRAM_API_HASH=${TELEGRAM_API_HASH}
+      - TELEGRAM_PHONE=${TELEGRAM_PHONE}
+      - ETHERSCAN_API_KEY=${ETHERSCAN_API_KEY}
+      - COINGECKO_API_KEY=${COINGECKO_API_KEY}
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+    command: python main_investigation_pipeline.py

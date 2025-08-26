@@ -1,0 +1,22 @@
+{
+  "output_dir": "results",
+  "data_dir": "data",
+  "telegram": {
+    "enabled": true
+  },
+  "blockchain": {
+    "enabled": true
+  },
+  "tokenomics": {
+    "enabled": true
+  },
+  "llm_analysis": {
+    "enabled": true
+  },
+  "victim_analysis": {
+    "enabled": true
+  },
+  "reporting": {
+    "enabled": true
+  }
+}
